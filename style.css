@@ -71,7 +71,6 @@ main :is(ol, ul) { margin: 0; padding-inline-start: var(--indent); }
 #home h2:not(:first-of-type) { margin-top: 1.7rem; }
 #home h2::after { content: none; }
 #home p { text-wrap: balance; word-break: keep-all; }
-#home p + p { margin-top: .25rem; }
 #home .email { text-wrap: wrap; overflow-wrap: anywhere; }
 .email small { display: inline-block; color: inherit; font-size: .88em; }
 .profiles li { font-size: .93rem; line-height: 1.9; }
