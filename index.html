@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kanta Masuki | 増木 貫太</title>
+  <title>Kanta Masuki</title>
   <meta name="description" content="Kanta Masuki, Department of Physics, The University of Tokyo. Research, publications, talks and academic background.">
   <link rel="stylesheet" href="style.css">
   <script src="site.js" defer></script>
@@ -11,53 +11,64 @@
 <body>
   <header>
     <div class="heading">
-      <h1><span data-ja="増木 貫太">Kanta Masuki</span> <span class="alternate" lang="ja" data-ja="Kanta Masuki">増木 貫太</span></h1>
+      <h1><a href="#home"><span data-ja="増木 貫太">Kanta Masuki</span> <span class="alternate" lang="en" data-ja="Kanta Masuki"></span></a></h1>
       <div class="languages">
         <a href="?lang=en" lang="en" data-lang="en" aria-current="true">English</a>
-        <a href="?lang=ja" lang="ja" data-lang="ja">日本語</a>
+        <a href="?lang=ja" data-lang="ja" data-ja="日本語">Japanese</a>
       </div>
     </div>
-    <p data-ja="東京大学大学院 理学系研究科 物理学専攻 博士課程">PhD student, Department of Physics, The University of Tokyo</p>
-    <p data-ja="日本学術振興会 特別研究員（DC1）">JSPS Research Fellow (DC1)</p>
-    <p class="profiles"><a href="https://scholar.google.com/citations?hl=en&amp;user=WS51vvQAAAAJ">Google Scholar</a> · <a href="https://github.com/kantamasuki">GitHub</a></p>
     <nav>
+      <a id="home-link" href="#home" data-ja="トップページ">Home</a>
       <a href="#research" data-ja="研究概要">Research</a>
-      <a href="#publications" data-ja="論文">Publications</a>
-      <a href="#talks" data-ja="講演">Talks</a>
-      <a href="#background" data-ja="略歴">Background</a>
+      <a id="papers-link" href="#publications" data-ja="論文">Publications</a>
+      <a href="#talks" data-ja="講演・賞">Talks &amp; Awards</a>
+      <a href="#cv">CV</a>
+      <a href="#other" data-ja="その他">Others</a>
     </nav>
   </header>
 
   <main>
+    <section id="home" aria-labelledby="home-link">
+      <div class="portrait" aria-hidden="true"></div>
+      <h2 data-ja="プロフィール">Profile</h2>
+      <p data-ja="東京大学大学院 理学系研究科 物理学専攻 博士課程">PhD student, Department of Physics, The University of Tokyo</p>
+      <p data-ja="日本学術振興会 特別研究員（DC1）">JSPS Research Fellow (DC1)</p>
+      <h2 data-ja="連絡先">Contact</h2>
+      <p class="email">Email: masuki_at_g.ecc.u-tokyo.ac.jp
+        <small data-ja="（_at_ → @）">(_at_ → @)</small></p>
+      <h2 data-ja="リンク">Links</h2>
+      <ul class="profiles">
+        <li><a href="https://scholar.google.com/citations?hl=en&amp;user=WS51vvQAAAAJ">Google Scholar</a></li>
+        <li><a href="https://github.com/kantamasuki">Github</a></li>
+        <li><a href="https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-24KJ0898/" data-ja="科研費（特別研究員奨励費）">JSPS KAKENHI</a></li>
+      </ul>
+    </section>
+
     <section id="research">
       <h2 data-ja="研究概要">Research</h2>
       <p data-ja="統計物理学のくりこみ群と機械学習の生成モデルの関係を研究しています。くりこみ群による粗視化を逆にたどり、長距離の相関から短距離の揺らぎまでを段階的に生成する手法に取り組んでいます。">I study the connection between the renormalization group in statistical physics and generative models in machine learning. My work uses inverse renormalization group flows to generate samples by reconstructing short-distance fluctuations from large-scale correlations.</p>
       <p data-ja="現在は、関数くりこみ群を用いて、学習用のサンプルを用意せずに与えられた作用から直接サンプリングする方法に関心があります。このほか、量子散逸系の相転移や、光と物質の強結合が物質の磁性やトポロジーに与える影響についても研究してきました。">I am currently interested in using the functional renormalization group to sample directly from a given action without training data. I have also worked on phase transitions in dissipative quantum systems and the effects of strong light–matter coupling on magnetism and topology.</p>
     </section>
 
-    <section id="publications">
-      <h2 data-ja="主要論文">Selected publications</h2>
-      <h3 data-ja="プレプリント">Preprints</h3>
-      <ol reversed lang="en">
+    <section id="publications" aria-labelledby="papers-link">
+      <h2 data-ja="原著論文">Original papers</h2>
+      <ol lang="en">
         <li>
           <cite>Data-Free Generative Sampling from Functional Renormalization Group</cite>
           <b>K. Masuki</b> and Y. Ashida.
-          <a href="https://arxiv.org/abs/2612.18298">arXiv:2612.18298</a> (2026).
+          <a href="https://arxiv.org/abs/2612.18298">arXiv:2612.18298</a>.
         </li>
         <li>
           <cite>Renormalization Group Flow Matching for Scalable Local Generative Modeling</cite>
           <b>K. Masuki</b> and Y. Ashida.
-          <a href="https://arxiv.org/abs/2608.23696">arXiv:2608.23696</a> (2026).
-          [<a href="https://github.com/kantamasuki/Local_RGFM">Code</a>]
+          <a href="https://arxiv.org/abs/2608.23696">arXiv:2608.23696</a>.
+          [<a href="https://github.com/kantamasuki/Local_RGFM">Github</a>]
         </li>
-      </ol>
-      <h3 data-ja="学術誌掲載論文">Journal articles</h3>
-      <ol reversed lang="en">
         <li>
           <cite>Generative diffusion model with inverse renormalization group flows</cite>
           <b>K. Masuki</b> and Y. Ashida.
           <a href="https://doi.org/10.1016/j.newton.2026.100741">Newton <b>3</b>, 100741 (2027)</a>.
-          [<a href="https://github.com/kantamasuki/RGDM">Code</a>]
+          [<a href="https://github.com/kantamasuki/RGDM">Github</a>]
         </li>
         <li>
           <cite>Cavity moiré materials: Controlling magnetic frustration with quantum light-matter interaction</cite>
@@ -96,9 +107,64 @@
         <dd><cite lang="en">Cavity QED control of quantum materials</cite>
           <a href="https://sites.google.com/view/statphys-seminar" data-ja="東京大学 StatPhys セミナー">StatPhys Seminar, The University of Tokyo</a></dd>
       </dl>
+      <h2 data-ja="受賞">Awards</h2>
+      <dl class="awards">
+        <dt data-ja="2026年9月">September 2026</dt>
+        <dd><a lang="en" href="https://www.phys.s.u-tokyo.ac.jp/en/news/5791/">EPL Best Poster Prize</a> · ERG2026</dd>
+        <dt data-ja="2023年9月">September 2023</dt>
+        <dd data-ja="日本物理学会 第78回年次大会 学生優秀発表賞">Student Presentation Award · 78th Annual Meeting of the Physical Society of Japan</dd>
+        <dt data-ja="2022年3月">March 2022</dt>
+        <dd lang="en">Award of Faculty of Science · The University of Tokyo</dd>
+      </dl>
+      <h2 data-ja="学会発表（口頭）">Conference talks</h2>
+      <dl>
+        <dt data-ja="2025年7月">July 2025</dt>
+        <dd><cite lang="en">Generative Diffusion Model with Inverse Renormalization Group Flows</cite>
+          <a href="https://statphys29.org/wp-content/uploads/2025/07/STATPHYS-Scientific-Program-14-07.pdf#page=4" lang="en">29th International Conference on Statistical Physics, STATPHYS29</a></dd>
+        <dt data-ja="2025年2月">February 2025</dt>
+        <dd><cite lang="en">Generative Diffusion Model with Inverse Renormalization Group Flows</cite>
+          <a href="https://indico.ipmu.jp/event/459/contributions/8477/" data-ja="FoPM国際シンポジウム（東京大学）">FoPM International Symposium</a></dd>
+        <dt data-ja="2024年9月">September 2024</dt>
+        <dd><cite lang="en">Generative Modeling with Inverse Functional Renormalization Group Flows</cite>
+          <a href="https://onsite.gakkai-web.net/jps/jps_search/2024au/data2/html/program11.html" data-ja="日本物理学会 第79回年次大会">The Physical Society of Japan (JPS), 79th Annual Meeting</a></dd>
+        <dt data-ja="2023年9月">September 2023</dt>
+        <dd><cite lang="en">Controlling Magnetic Frustration in Cavity Moiré Materials with Quantum Light-Matter Interaction</cite>
+          <a href="https://onsite.gakkai-web.net/jps/jps_search/2023au/data2/html/program01.html" data-ja="日本物理学会 第78回年次大会">The Physical Society of Japan (JPS), 78th Annual Meeting</a></dd>
+        <dt data-ja="2023年8月">August 2023</dt>
+        <dd><cite lang="en">Nonperturbative Renormalization Group Analysis of Dissipative Quantum Phase Transition in Resistively Shunted Junctions</cite>
+          <a href="https://statphys28.org/program/0809.html" lang="en">28th International Conference on Statistical Physics, STATPHYS28</a></dd>
+        <dt data-ja="2022年9月">September 2022</dt>
+        <dd><cite lang="en">Quantum Geometry of Cavity Quantum Materials at Ultrastrong Couplings</cite>
+          <a href="https://onsite.gakkai-web.net/jps/jps_search/2022au/data2/html/program01.html" data-ja="日本物理学会 秋季大会">The Physical Society of Japan (JPS), Autumn Meeting</a></dd>
+        <dt data-ja="2022年3月">March 2022</dt>
+        <dd><cite lang="en">Nonperturbative Renormalization Group Analysis of Dissipative Quantum Phase Transition in Josephson Junctions</cite>
+          <a href="https://onsite.gakkai-web.net/jps/jps_search/2022sp/data2/html/program11.html" data-ja="日本物理学会 第77回年次大会">The Physical Society of Japan (JPS), 77th Annual Meeting</a></dd>
+      </dl>
+      <h2 data-ja="ポスター発表">Poster presentations</h2>
+      <dl>
+        <dt data-ja="2026年11月">November 2026</dt>
+        <dd><cite lang="en">Generative Modeling with Inverse Renormalization Group Flows</cite>
+          <a href="https://sites.google.com/view/tomiohtsukiwebsite/sophia-symposium-coevolution-of-ai-and-physics" lang="en">Sophia Symposium: Coevolution of AI and Physics (SSCAIP 2026)</a></dd>
+        <dt data-ja="2026年9月">September 2026</dt>
+        <dd><cite lang="en">Generative Modeling with Inverse Renormalization Group Flows</cite>
+          <a href="https://indico.global/event/16125/" lang="en">13th International Conference on the Exact Renormalization Group (ERG2026)</a></dd>
+        <dt data-ja="2024年11月">November 2024</dt>
+        <dd><cite lang="en">Generative Diffusion Models with Inverse Renormalization Group Flows</cite>
+          <a href="https://www.phys.s.u-tokyo.ac.jp/wp-content/uploads/2024/11/DAIKIN-International-Symposium-on-Physics-of-Intelligence_.pdf#page=15" lang="en">DAIKIN International Symposium on Physics of Intelligence</a></dd>
+        <dt data-ja="2023年10月">October 2023</dt>
+        <dd><cite lang="en">Generative Models with Inverse Functional Renormalization Group Flows</cite>
+          <a href="https://www.phys.s.u-tokyo.ac.jp/about/39182/" lang="en">IPI–DAIKIN Symposium</a></dd>
+        <dt data-ja="2023年9月">September 2023</dt>
+        <dd><cite lang="en">Cavity Moiré Materials: Controlling Magnetic Frustration with Quantum Light-Matter Interaction</cite>
+          <a href="https://groups.oist.jp/cqd/cqd-2023" lang="en">Okinawa School in Physics 2023: Coherent Quantum Dynamics</a></dd>
+        <dt data-ja="2023年2月">February 2023</dt>
+        <dd><cite lang="en">Cavity Moiré Materials: Controlling Correlated Phases of Matter with Quantum Light-Matter Couplings</cite>
+          <a href="https://indico.ipmu.jp/event/420/contributions/7326/" data-ja="FoPM国際シンポジウム（東京大学）">FoPM International Symposium</a></dd>
+      </dl>
     </section>
 
-    <section id="background">
+    <section id="cv" aria-label="CV">
+      <p><a href="cv.pdf" target="_blank" rel="noopener" data-ja="履歴書（英語版PDF）">Curriculum Vitae (PDF)</a></p>
       <h2 data-ja="略歴">Academic background</h2>
       <dl>
         <dt data-ja="2026年10月〜">Oct 2026 – present</dt>
@@ -109,11 +175,19 @@
         <dd data-ja="日本学術振興会 特別研究員（DC1）">JSPS Research Fellow (DC1)</dd>
         <dt data-ja="2024年3月">Mar 2024</dt>
         <dd data-ja="東京大学大学院 理学系研究科 物理学専攻 修士課程修了">MS in Physics, The University of Tokyo</dd>
+        <dt data-ja="2022年4月〜">Apr 2022 – present</dt>
+        <dd data-ja="東京大学 FoPM リサーチ・アシスタント">Research Assistant, FoPM, The University of Tokyo</dd>
         <dt data-ja="2022年3月">Mar 2022</dt>
         <dd data-ja="東京大学 理学部 物理学科 卒業">BS in Physics, The University of Tokyo</dd>
+        <dt data-ja="2018年3月">Mar 2018</dt>
+        <dd data-ja="聖光学院高等学校 卒業">Seiko Gakuin High School, Yokohama, Japan</dd>
       </dl>
     </section>
+
+    <section id="other">
+      <h2 data-ja="研究ノート">Research notes</h2>
+      <p data-ja="現在、公開中の研究ノートはありません。">No research notes have been published yet.</p>
+    </section>
   </main>
-  <footer><a href="#top" data-ja="ページ上部へ">Back to top</a></footer>
 </body>
 </html>
