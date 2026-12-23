@@ -5,6 +5,9 @@ if (new URLSearchParams(location.search).get("lang") === "ja") {
   document.querySelector(".alternate").lang = "en";
   document.querySelector("[data-lang=en]").removeAttribute("aria-current");
   document.querySelector("[data-lang=ja]").setAttribute("aria-current", "true");
+  for (const link of document.querySelectorAll("[data-href-ja]")) {
+    link.href = link.dataset.hrefJa;
+  }
   for (const element of document.querySelectorAll("[data-ja]")) {
     element.textContent = element.dataset.ja;
   }
