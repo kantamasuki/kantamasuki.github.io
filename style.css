@@ -123,6 +123,34 @@ h2::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
 #research p + p { margin-top: .85rem; }
 li, dd, dt { font-size: .92rem; line-height: 1.65; }
 li { color: var(--muted); }
+#other .ja-only:not(:lang(ja)) { display: none; }
+#other a[hreflang] { white-space: nowrap; }
+#other > p { line-height: 1.45; }
+#other h3 {
+  margin: .85em 0 .35em var(--indent);
+  font-size: inherit;
+  line-height: 1.4;
+  font-weight: 700;
+  color: var(--accent);
+}
+#other li {
+  position: relative;
+  list-style: none;
+  padding-inline-start: 1em;
+  font-size: inherit;
+  line-height: 1.4;
+  color: inherit;
+}
+#other li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: .55em;
+  width: .3em;
+  height: .3em;
+  border-radius: 50%;
+  background: currentColor;
+}
 #publications li + li { margin-top: 1.6rem; }
 li::marker { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .85rem; }
 cite {
