@@ -129,6 +129,7 @@ li { color: var(--muted); }
   font-size: .92em;
   white-space: nowrap;
 }
+#other ul + h2 { margin-top: 2.6rem; }
 #other > p { line-height: 1.45; }
 #other h3 {
   margin: .85em 0 .35em var(--indent);
