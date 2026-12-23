@@ -124,7 +124,11 @@ h2::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
 li, dd, dt { font-size: .92rem; line-height: 1.65; }
 li { color: var(--muted); }
 #other .ja-only:not(:lang(ja)) { display: none; }
-#other a[hreflang] { white-space: nowrap; }
+#other a[href$=".pdf"] {
+  margin-inline-start: .278rem;
+  font-size: .92em;
+  white-space: nowrap;
+}
 #other > p { line-height: 1.45; }
 #other h3 {
   margin: .85em 0 .35em var(--indent);
